@@ -1,0 +1,21 @@
+
+venv/
+env/
+.env
+.venv/
+
+__pycache__/
+*.pyc
+*.pyo
+
+.DS_Store
+Thumbs.db
+
+# Логи и базы данных (если используете SQLite)
+*.log
+*.sqlite3
+db.sqlite3
+
+.idea/
+.vscode/
+*.swp
